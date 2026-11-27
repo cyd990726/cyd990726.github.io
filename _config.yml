@@ -1,0 +1,10 @@
+title: cyd990726 的博客
+description: 记录想法、作品与生活
+lang: zh-CN
+timezone: Asia/Shanghai
+url: ""
+baseurl: ""
+permalink: /posts/:title/
+markdown: kramdown
+exclude:
+  - README.md
