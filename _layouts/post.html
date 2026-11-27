@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="eyebrow">文章 · {{ page.date | date: "%Y 年 %m 月 %d 日" }}</p>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="article-body">{{ content }}</div>
+  <p class="back"><a href="{{ '/' | relative_url }}">← 返回首页</a></p>
+</article>
